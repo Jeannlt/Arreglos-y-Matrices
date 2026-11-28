@@ -1,7 +1,6 @@
 # Tarea Individual - Traducción a Java 2 (Arreglos y Matrices)
 
 - **Estudiante:** Jean Lucas Tituana Calderon
-- **Usuario de GitHub:** Jeannlt
 - **Fecha de entrega:** 28/11/2026
 
 ## Lista de archivos
